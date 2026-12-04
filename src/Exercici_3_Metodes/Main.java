@@ -3,19 +3,69 @@ package Exercici_3_Metodes;
 import java.util.Scanner;
 
 public class Main {
-   Scanner sc = new Scanner (System.in);
+   public static void main(String[] args) {
 
-   int[] numerosUsuario = new int[6];
-   int[] numerosPrimitiva = new int[6];
-   
-   
+      Scanner sc = new Scanner(System.in);
 
+      System.out.print("Introduce el primer número: ");
+      double num1 = sc.nextDouble();
 
+      System.out.print("Introduce el segundo número: ");
+      double num2 = sc.nextDouble();
 
+      System.out.println("\n--- MENÚ ---");
+      System.out.println("1. Suma");
+      System.out.println("2. Resta");
+      System.out.println("3. Producto");
+      System.out.println("4. División");
+      System.out.println("5. Exponencial");
 
+      System.out.print("Escoge una opción: ");
+      int opcion = sc.nextInt();
 
+      switch (opcion) {
+         case 1:
+            System.out.println("Resultado: " + suma(num1, num2));
+            break;
 
+         case 2:
+            System.out.println("Resultado: " + resta(num1, num2));
+            break;
 
+         case 3:
+            System.out.println("Resultado: " + producto(num1, num2));
+            break;
 
+         case 4:
+            System.out.println("Resultado: " + division(num1, num2));
+            break;
 
+         case 5:
+            System.out.println("Resultado: " + exponencial(num1, num2));
+            break;
+
+         default:
+            System.out.println("Opción incorrecta.");
+      }
+   }
+
+   public static double suma(double num1, double num2) {
+      return num1 + num2;
+   }
+
+   public static double resta(double num1, double num2) {
+      return num1 - num2;
+   }
+
+   public static double producto(double num1, double num2) {
+      return num1 * num2;
+   }
+
+   public static double division(double num1, double num2) {
+      return num1 / num2;
+   }
+
+   public static double exponencial(double num1, double num2) {
+      return Math.pow(num1, num2);
+   }
 }
